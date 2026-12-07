@@ -2638,6 +2638,7 @@ lobby.hyperlucky.com
 lobby.play.quatro.casino
 lobo1.vip
 lobo11.vip
+lobo2.vip
 lobo22.vip
 lobo4.vip
 lobo444.com

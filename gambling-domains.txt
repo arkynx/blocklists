@@ -1194,6 +1194,7 @@ bet261.mg
 bet30.casa
 bet30.club
 bet30.fans
+bet30.foo
 bet30.it.com
 bet30.shop
 bet30.us

@@ -2852,6 +2852,7 @@ luckycola.art
 luckycola.cool
 luckycola.es
 luckycola.gy
+luckycola.style
 luckycola.tf
 luckycola.us
 luckycola.ws
